@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "salesforce-llm-service"
+version = "0.1.0"
+description = "A reusable Python client for Salesforce Einstein LLM Gateway."
+authors = [
+  { name = "Subash Keshapragada", email = "subash.kesh@gmail.com" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+  "requests",
+  "python-dotenv"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
